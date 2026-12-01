@@ -1,5 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35656135/README.md)
-
 # Rapport big data
 
 URL de l'application déployée: https://monnouveauprojettinyinsta.ew.r.appspot.com/
